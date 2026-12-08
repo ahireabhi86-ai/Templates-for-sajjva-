@@ -1,0 +1,161 @@
+{
+  "scope": "local Chromium prototype; not a WCAG or physical-device certification",
+  "flagships": {
+    "ME01": {
+      "reducedMotion": true,
+      "stage": "opening-stage art-me01 is-open",
+      "title": "Aarohi & Vihaan",
+      "titleVisible": true,
+      "dateVisible": true,
+      "hotspotEnabled": true,
+      "overflow": 0,
+      "imageLabel": "Wada-inspired doors, an original Paithani-inspired weave, mango-leaf toran, mogra and a decorative sugar bowl",
+      "accessibleControls": 26,
+      "unnamedControls": 0
+    },
+    "GE02": {
+      "reducedMotion": true,
+      "stage": "opening-stage art-ge02 is-open",
+      "title": "Aarohi & Vihaan",
+      "titleVisible": true,
+      "dateVisible": true,
+      "hotspotEnabled": true,
+      "overflow": 0,
+      "imageLabel": "Patan Patola-inspired geometric weave, toran and haveli frame",
+      "accessibleControls": 28,
+      "unnamedControls": 0
+    },
+    "ME04": {
+      "reducedMotion": true,
+      "stage": "opening-stage art-me04 is-open",
+      "title": "Maitri & Kiran",
+      "titleVisible": true,
+      "dateVisible": true,
+      "hotspotEnabled": true,
+      "overflow": 0,
+      "imageLabel": "Lotus opening over peaceful water with Bodhi leaves; no religious text supplied",
+      "accessibleControls": 28,
+      "unnamedControls": 0
+    },
+    "MW07": {
+      "reducedMotion": true,
+      "stage": "opening-stage art-mw07 lantern-lit is-open",
+      "title": "Amina & Zayd",
+      "titleVisible": true,
+      "dateVisible": true,
+      "hotspotEnabled": true,
+      "overflow": 0,
+      "imageLabel": "Original emerald arch and lantern artwork for a family-configured Nikah invitation",
+      "accessibleControls": 26,
+      "unnamedControls": 0,
+      "urduOptIn": {
+        "defaultOff": true,
+        "fontLoaded": true,
+        "mobileOverflow": 0
+      }
+    }
+  },
+  "keyboard": {
+    "openByEnter": true,
+    "initialFocus": "close button",
+    "tabOrder": [
+      "Close invitation preview",
+      "Toggle optional opening sound",
+      "TAP TO OPEN"
+    ],
+    "hiddenHotspotSkipped": true,
+    "openByEnterReducedMotion": true,
+    "noteKeyboardToggle": true,
+    "hotspotTabFocus": {
+      "action": "scene-detail",
+      "focusVisible": true
+    },
+    "soundFocusRestored": {
+      "action": "toggle-sound",
+      "pressed": "false"
+    },
+    "sideModeFocusRestored": {
+      "customize": {
+        "mode": "customize",
+        "pressed": "true",
+        "inside": true
+      },
+      "notes": {
+        "mode": "notes",
+        "pressed": "true"
+      }
+    },
+    "escapeCloses": true,
+    "focusRestored": true,
+    "activeButtonFocusStyle": {
+      "action": "stage-primary",
+      "focusVisible": true,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "outlineColor": "rgb(16, 16, 16)"
+    },
+    "unnamedControls": 0
+  },
+  "performance": {
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "dpr": 1
+    },
+    "navigation": {
+      "ttfbMs": 43.1,
+      "domContentLoadedMs": 232.8,
+      "loadMs": 233.6
+    },
+    "paint": {
+      "first-paint": 280,
+      "first-contentful-paint": 280
+    },
+    "resources": [
+      {
+        "name": "/src/styles.css",
+        "durationMs": 33,
+        "encodedBytes": 84866,
+        "transferBytes": 85166,
+        "initiatorType": "link"
+      },
+      {
+        "name": "/src/app.js",
+        "durationMs": 47.2,
+        "encodedBytes": 123678,
+        "transferBytes": 123978,
+        "initiatorType": "script"
+      },
+      {
+        "name": "/src/locales.js",
+        "durationMs": 7.6,
+        "encodedBytes": 19131,
+        "transferBytes": 19431,
+        "initiatorType": "script"
+      },
+      {
+        "name": "/src/catalog.json",
+        "durationMs": 14.3,
+        "encodedBytes": 127033,
+        "transferBytes": 127333,
+        "initiatorType": "fetch"
+      },
+      {
+        "name": "/assets/fonts/NotoNastaliqUrdu-MW07-subset.ttf",
+        "durationMs": 64.6,
+        "encodedBytes": 44588,
+        "transferBytes": 44888,
+        "initiatorType": "css"
+      }
+    ],
+    "resourceBytes": 399296,
+    "longTasks": [],
+    "layoutShifts": [],
+    "memory": {
+      "usedJSHeapSize": 10000000,
+      "totalJSHeapSize": 10000000
+    }
+  },
+  "errors": [],
+  "externalRequests": []
+}

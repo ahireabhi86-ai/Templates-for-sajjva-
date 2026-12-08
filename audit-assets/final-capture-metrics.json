@@ -1,0 +1,1545 @@
+{
+  "after": {
+    "ME01": {
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "documentWidth": 1365,
+      "clientWidth": 1365,
+      "stage": {
+        "left": 96.5,
+        "top": 204,
+        "right": 817,
+        "bottom": 564,
+        "width": 720.5,
+        "height": 360
+      },
+      "hotspot": {
+        "left": 627,
+        "top": 253,
+        "right": 797,
+        "bottom": 284,
+        "width": 170,
+        "height": 31
+      },
+      "detail": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "title": {
+        "left": 334.875,
+        "top": 427.984375,
+        "right": 578.625,
+        "bottom": 467.5,
+        "width": 243.75,
+        "height": 39.515625
+      },
+      "date": {
+        "left": 346.265625,
+        "top": 475.5,
+        "right": 567.234375,
+        "bottom": 492,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 353.203125,
+        "top": 410.984375,
+        "right": 560.28125,
+        "bottom": 419.984375,
+        "width": 207.078125,
+        "height": 9
+      },
+      "actions": {
+        "left": 305.703125,
+        "top": 505,
+        "right": 607.796875,
+        "bottom": 539,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 733.65625,
+        "top": 216,
+        "right": 801,
+        "bottom": 242,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": true,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": null,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-me01 is-open",
+      "names": "Aarohi & Vihaan",
+      "pageErrors": [],
+      "errors": [],
+      "reducedMotion": true
+    },
+    "GE02": {
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "documentWidth": 1365,
+      "clientWidth": 1365,
+      "stage": {
+        "left": 96.5,
+        "top": 204,
+        "right": 817,
+        "bottom": 564,
+        "width": 720.5,
+        "height": 360
+      },
+      "hotspot": {
+        "left": 627,
+        "top": 253,
+        "right": 797,
+        "bottom": 284,
+        "width": 170,
+        "height": 31
+      },
+      "detail": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "title": {
+        "left": 334.875,
+        "top": 427.984375,
+        "right": 578.625,
+        "bottom": 467.5,
+        "width": 243.75,
+        "height": 39.515625
+      },
+      "date": {
+        "left": 346.265625,
+        "top": 475.5,
+        "right": 567.234375,
+        "bottom": 492,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 342.515625,
+        "top": 410.984375,
+        "right": 570.984375,
+        "bottom": 419.984375,
+        "width": 228.46875,
+        "height": 9
+      },
+      "actions": {
+        "left": 305.703125,
+        "top": 505,
+        "right": 607.796875,
+        "bottom": 539,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 733.65625,
+        "top": 216,
+        "right": 801,
+        "bottom": 242,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": true,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": null,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-ge02 is-open",
+      "names": "Aarohi & Vihaan",
+      "pageErrors": [],
+      "errors": [],
+      "reducedMotion": true
+    },
+    "ME04": {
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "documentWidth": 1365,
+      "clientWidth": 1365,
+      "stage": {
+        "left": 96.5,
+        "top": 204,
+        "right": 817,
+        "bottom": 564,
+        "width": 720.5,
+        "height": 360
+      },
+      "hotspot": {
+        "left": 627,
+        "top": 253,
+        "right": 797,
+        "bottom": 284,
+        "width": 170,
+        "height": 31
+      },
+      "detail": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "title": {
+        "left": 349.6875,
+        "top": 427.984375,
+        "right": 563.796875,
+        "bottom": 467.5,
+        "width": 214.109375,
+        "height": 39.515625
+      },
+      "date": {
+        "left": 346.265625,
+        "top": 475.5,
+        "right": 567.234375,
+        "bottom": 492,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 363.71875,
+        "top": 410.984375,
+        "right": 549.765625,
+        "bottom": 419.984375,
+        "width": 186.046875,
+        "height": 9
+      },
+      "actions": {
+        "left": 305.703125,
+        "top": 505,
+        "right": 607.796875,
+        "bottom": 539,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 733.65625,
+        "top": 216,
+        "right": 801,
+        "bottom": 242,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": true,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": null,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-me04 is-open",
+      "names": "Maitri & Kiran",
+      "pageErrors": [],
+      "errors": [],
+      "reducedMotion": true
+    },
+    "MW07": {
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "documentWidth": 1365,
+      "clientWidth": 1365,
+      "stage": {
+        "left": 96.5,
+        "top": 204,
+        "right": 817,
+        "bottom": 564,
+        "width": 720.5,
+        "height": 360
+      },
+      "hotspot": {
+        "left": 627,
+        "top": 253,
+        "right": 797,
+        "bottom": 284,
+        "width": 170,
+        "height": 31
+      },
+      "detail": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "title": {
+        "left": 348.546875,
+        "top": 427.984375,
+        "right": 564.9375,
+        "bottom": 467.5,
+        "width": 216.390625,
+        "height": 39.515625
+      },
+      "date": {
+        "left": 346.265625,
+        "top": 475.5,
+        "right": 567.234375,
+        "bottom": 492,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 385.140625,
+        "top": 410.984375,
+        "right": 528.34375,
+        "bottom": 419.984375,
+        "width": 143.203125,
+        "height": 9
+      },
+      "actions": {
+        "left": 305.703125,
+        "top": 505,
+        "right": 607.796875,
+        "bottom": 539,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 733.65625,
+        "top": 216,
+        "right": 801,
+        "bottom": 242,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": true,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": null,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-mw07 lantern-lit is-open",
+      "names": "Amina & Zayd",
+      "pageErrors": [],
+      "errors": [],
+      "reducedMotion": true
+    }
+  },
+  "afterNotes": {
+    "ME01": {
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "documentWidth": 1365,
+      "clientWidth": 1365,
+      "stage": {
+        "left": 96.5,
+        "top": 204,
+        "right": 817,
+        "bottom": 564,
+        "width": 720.5,
+        "height": 360
+      },
+      "hotspot": {
+        "left": 627,
+        "top": 253,
+        "right": 797,
+        "bottom": 284,
+        "width": 170,
+        "height": 31
+      },
+      "detail": {
+        "left": 547,
+        "top": 292,
+        "right": 797,
+        "bottom": 355.8125,
+        "width": 250,
+        "height": 63.8125
+      },
+      "title": {
+        "left": 334.875,
+        "top": 427.984375,
+        "right": 578.625,
+        "bottom": 467.5,
+        "width": 243.75,
+        "height": 39.515625
+      },
+      "date": {
+        "left": 346.265625,
+        "top": 475.5,
+        "right": 567.234375,
+        "bottom": 492,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 353.203125,
+        "top": 410.984375,
+        "right": 560.28125,
+        "bottom": 419.984375,
+        "width": 207.078125,
+        "height": 9
+      },
+      "actions": {
+        "left": 305.703125,
+        "top": 505,
+        "right": 607.796875,
+        "bottom": 539,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 733.65625,
+        "top": 216,
+        "right": 801,
+        "bottom": 242,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": false,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": 55.171875,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-me01 is-open",
+      "names": "Aarohi & Vihaan",
+      "pageErrors": [],
+      "errors": []
+    },
+    "GE02": {
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "documentWidth": 1365,
+      "clientWidth": 1365,
+      "stage": {
+        "left": 96.5,
+        "top": 204,
+        "right": 817,
+        "bottom": 564,
+        "width": 720.5,
+        "height": 360
+      },
+      "hotspot": {
+        "left": 627,
+        "top": 253,
+        "right": 797,
+        "bottom": 284,
+        "width": 170,
+        "height": 31
+      },
+      "detail": {
+        "left": 547,
+        "top": 292,
+        "right": 797,
+        "bottom": 355.8125,
+        "width": 250,
+        "height": 63.8125
+      },
+      "title": {
+        "left": 334.875,
+        "top": 427.984375,
+        "right": 578.625,
+        "bottom": 467.5,
+        "width": 243.75,
+        "height": 39.515625
+      },
+      "date": {
+        "left": 346.265625,
+        "top": 475.5,
+        "right": 567.234375,
+        "bottom": 492,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 342.515625,
+        "top": 410.984375,
+        "right": 570.984375,
+        "bottom": 419.984375,
+        "width": 228.46875,
+        "height": 9
+      },
+      "actions": {
+        "left": 305.703125,
+        "top": 505,
+        "right": 607.796875,
+        "bottom": 539,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 733.65625,
+        "top": 216,
+        "right": 801,
+        "bottom": 242,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": false,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": 55.171875,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-ge02 is-open",
+      "names": "Aarohi & Vihaan",
+      "pageErrors": [],
+      "errors": []
+    },
+    "ME04": {
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "documentWidth": 1365,
+      "clientWidth": 1365,
+      "stage": {
+        "left": 96.5,
+        "top": 204,
+        "right": 817,
+        "bottom": 564,
+        "width": 720.5,
+        "height": 360
+      },
+      "hotspot": {
+        "left": 627,
+        "top": 253,
+        "right": 797,
+        "bottom": 284,
+        "width": 170,
+        "height": 31
+      },
+      "detail": {
+        "left": 547,
+        "top": 292,
+        "right": 797,
+        "bottom": 341.875,
+        "width": 250,
+        "height": 49.875
+      },
+      "title": {
+        "left": 349.6875,
+        "top": 427.984375,
+        "right": 563.796875,
+        "bottom": 467.5,
+        "width": 214.109375,
+        "height": 39.515625
+      },
+      "date": {
+        "left": 346.265625,
+        "top": 475.5,
+        "right": 567.234375,
+        "bottom": 492,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 363.71875,
+        "top": 410.984375,
+        "right": 549.765625,
+        "bottom": 419.984375,
+        "width": 186.046875,
+        "height": 9
+      },
+      "actions": {
+        "left": 305.703125,
+        "top": 505,
+        "right": 607.796875,
+        "bottom": 539,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 733.65625,
+        "top": 216,
+        "right": 801,
+        "bottom": 242,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": false,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": 69.109375,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-me04 is-open",
+      "names": "Maitri & Kiran",
+      "pageErrors": [],
+      "errors": []
+    },
+    "MW07": {
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "documentWidth": 1365,
+      "clientWidth": 1365,
+      "stage": {
+        "left": 96.5,
+        "top": 204,
+        "right": 817,
+        "bottom": 564,
+        "width": 720.5,
+        "height": 360
+      },
+      "hotspot": {
+        "left": 627,
+        "top": 253,
+        "right": 797,
+        "bottom": 284,
+        "width": 170,
+        "height": 31
+      },
+      "detail": {
+        "left": 547,
+        "top": 292,
+        "right": 797,
+        "bottom": 341.875,
+        "width": 250,
+        "height": 49.875
+      },
+      "title": {
+        "left": 348.546875,
+        "top": 427.984375,
+        "right": 564.9375,
+        "bottom": 467.5,
+        "width": 216.390625,
+        "height": 39.515625
+      },
+      "date": {
+        "left": 346.265625,
+        "top": 475.5,
+        "right": 567.234375,
+        "bottom": 492,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 385.140625,
+        "top": 410.984375,
+        "right": 528.34375,
+        "bottom": 419.984375,
+        "width": 143.203125,
+        "height": 9
+      },
+      "actions": {
+        "left": 305.703125,
+        "top": 505,
+        "right": 607.796875,
+        "bottom": 539,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 733.65625,
+        "top": 216,
+        "right": 801,
+        "bottom": 242,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": false,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": 69.109375,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-mw07 lantern-lit is-open geometry-highlighted",
+      "names": "Amina & Zayd",
+      "pageErrors": [],
+      "errors": []
+    }
+  },
+  "after-mobile": {
+    "ME01": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "clientWidth": 390,
+      "stage": {
+        "left": 20,
+        "top": 181.890625,
+        "right": 370,
+        "bottom": 481.890625,
+        "width": 350,
+        "height": 300
+      },
+      "hotspot": {
+        "left": 312,
+        "top": 230.890625,
+        "right": 356,
+        "bottom": 274.890625,
+        "width": 44,
+        "height": 44
+      },
+      "detail": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "title": {
+        "left": 98.78125,
+        "top": 357.203125,
+        "right": 291.21875,
+        "bottom": 388.390625,
+        "width": 192.4375,
+        "height": 31.1875
+      },
+      "date": {
+        "left": 84.515625,
+        "top": 396.390625,
+        "right": 305.484375,
+        "bottom": 412.890625,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 91.453125,
+        "top": 340.203125,
+        "right": 298.53125,
+        "bottom": 349.203125,
+        "width": 207.078125,
+        "height": 9
+      },
+      "actions": {
+        "left": 43.953125,
+        "top": 425.890625,
+        "right": 346.046875,
+        "bottom": 459.890625,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 288.65625,
+        "top": 192.890625,
+        "right": 356,
+        "bottom": 218.890625,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": true,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": null,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-me01 is-open",
+      "names": "Aarohi & Vihaan",
+      "pageErrors": [],
+      "errors": [],
+      "reducedMotion": true
+    },
+    "GE02": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "clientWidth": 390,
+      "stage": {
+        "left": 20,
+        "top": 181.890625,
+        "right": 370,
+        "bottom": 481.890625,
+        "width": 350,
+        "height": 300
+      },
+      "hotspot": {
+        "left": 312,
+        "top": 230.890625,
+        "right": 356,
+        "bottom": 274.890625,
+        "width": 44,
+        "height": 44
+      },
+      "detail": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "title": {
+        "left": 98.78125,
+        "top": 357.203125,
+        "right": 291.21875,
+        "bottom": 388.390625,
+        "width": 192.4375,
+        "height": 31.1875
+      },
+      "date": {
+        "left": 84.515625,
+        "top": 396.390625,
+        "right": 305.484375,
+        "bottom": 412.890625,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 80.765625,
+        "top": 340.203125,
+        "right": 309.234375,
+        "bottom": 349.203125,
+        "width": 228.46875,
+        "height": 9
+      },
+      "actions": {
+        "left": 43.953125,
+        "top": 425.890625,
+        "right": 346.046875,
+        "bottom": 459.890625,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 288.65625,
+        "top": 192.890625,
+        "right": 356,
+        "bottom": 218.890625,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": true,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": null,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-ge02 is-open",
+      "names": "Aarohi & Vihaan",
+      "pageErrors": [],
+      "errors": [],
+      "reducedMotion": true
+    },
+    "ME04": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "clientWidth": 390,
+      "stage": {
+        "left": 20,
+        "top": 181.890625,
+        "right": 370,
+        "bottom": 481.890625,
+        "width": 350,
+        "height": 300
+      },
+      "hotspot": {
+        "left": 312,
+        "top": 230.890625,
+        "right": 356,
+        "bottom": 274.890625,
+        "width": 44,
+        "height": 44
+      },
+      "detail": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "title": {
+        "left": 110.484375,
+        "top": 357.203125,
+        "right": 279.515625,
+        "bottom": 388.390625,
+        "width": 169.03125,
+        "height": 31.1875
+      },
+      "date": {
+        "left": 84.515625,
+        "top": 396.390625,
+        "right": 305.484375,
+        "bottom": 412.890625,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 101.96875,
+        "top": 340.203125,
+        "right": 288.015625,
+        "bottom": 349.203125,
+        "width": 186.046875,
+        "height": 9
+      },
+      "actions": {
+        "left": 43.953125,
+        "top": 425.890625,
+        "right": 346.046875,
+        "bottom": 459.890625,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 288.65625,
+        "top": 192.890625,
+        "right": 356,
+        "bottom": 218.890625,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": true,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": null,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-me04 is-open",
+      "names": "Maitri & Kiran",
+      "pageErrors": [],
+      "errors": [],
+      "reducedMotion": true
+    },
+    "MW07": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "clientWidth": 390,
+      "stage": {
+        "left": 20,
+        "top": 181.890625,
+        "right": 370,
+        "bottom": 481.890625,
+        "width": 350,
+        "height": 300
+      },
+      "hotspot": {
+        "left": 312,
+        "top": 230.890625,
+        "right": 356,
+        "bottom": 274.890625,
+        "width": 44,
+        "height": 44
+      },
+      "detail": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "title": {
+        "left": 109.578125,
+        "top": 357.203125,
+        "right": 280.40625,
+        "bottom": 388.390625,
+        "width": 170.828125,
+        "height": 31.1875
+      },
+      "date": {
+        "left": 84.515625,
+        "top": 396.390625,
+        "right": 305.484375,
+        "bottom": 412.890625,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 123.390625,
+        "top": 340.203125,
+        "right": 266.59375,
+        "bottom": 349.203125,
+        "width": 143.203125,
+        "height": 9
+      },
+      "actions": {
+        "left": 43.953125,
+        "top": 425.890625,
+        "right": 346.046875,
+        "bottom": 459.890625,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 288.65625,
+        "top": 192.890625,
+        "right": 356,
+        "bottom": 218.890625,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": true,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": null,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-mw07 lantern-lit is-open",
+      "names": "Amina & Zayd",
+      "pageErrors": [],
+      "errors": [],
+      "reducedMotion": true
+    }
+  },
+  "after-mobileNotes": {
+    "ME01": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "clientWidth": 390,
+      "stage": {
+        "left": 20,
+        "top": 181.890625,
+        "right": 370,
+        "bottom": 481.890625,
+        "width": 350,
+        "height": 300
+      },
+      "hotspot": {
+        "left": 312,
+        "top": 230.890625,
+        "right": 356,
+        "bottom": 274.890625,
+        "width": 44,
+        "height": 44
+      },
+      "detail": {
+        "left": 106,
+        "top": 279.890625,
+        "right": 356,
+        "bottom": 327.453125,
+        "width": 250,
+        "height": 47.5625
+      },
+      "title": {
+        "left": 98.78125,
+        "top": 357.203125,
+        "right": 291.21875,
+        "bottom": 388.390625,
+        "width": 192.4375,
+        "height": 31.1875
+      },
+      "date": {
+        "left": 84.515625,
+        "top": 396.390625,
+        "right": 305.484375,
+        "bottom": 412.890625,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 91.453125,
+        "top": 340.203125,
+        "right": 298.53125,
+        "bottom": 349.203125,
+        "width": 207.078125,
+        "height": 9
+      },
+      "actions": {
+        "left": 43.953125,
+        "top": 425.890625,
+        "right": 346.046875,
+        "bottom": 459.890625,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 288.65625,
+        "top": 192.890625,
+        "right": 356,
+        "bottom": 218.890625,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": false,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": 12.75,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-me01 is-open",
+      "names": "Aarohi & Vihaan",
+      "pageErrors": [],
+      "errors": []
+    },
+    "GE02": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "clientWidth": 390,
+      "stage": {
+        "left": 20,
+        "top": 181.890625,
+        "right": 370,
+        "bottom": 481.890625,
+        "width": 350,
+        "height": 300
+      },
+      "hotspot": {
+        "left": 312,
+        "top": 230.890625,
+        "right": 356,
+        "bottom": 274.890625,
+        "width": 44,
+        "height": 44
+      },
+      "detail": {
+        "left": 106,
+        "top": 279.890625,
+        "right": 356,
+        "bottom": 327.453125,
+        "width": 250,
+        "height": 47.5625
+      },
+      "title": {
+        "left": 98.78125,
+        "top": 357.203125,
+        "right": 291.21875,
+        "bottom": 388.390625,
+        "width": 192.4375,
+        "height": 31.1875
+      },
+      "date": {
+        "left": 84.515625,
+        "top": 396.390625,
+        "right": 305.484375,
+        "bottom": 412.890625,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 80.765625,
+        "top": 340.203125,
+        "right": 309.234375,
+        "bottom": 349.203125,
+        "width": 228.46875,
+        "height": 9
+      },
+      "actions": {
+        "left": 43.953125,
+        "top": 425.890625,
+        "right": 346.046875,
+        "bottom": 459.890625,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 288.65625,
+        "top": 192.890625,
+        "right": 356,
+        "bottom": 218.890625,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": false,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": 12.75,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-ge02 is-open",
+      "names": "Aarohi & Vihaan",
+      "pageErrors": [],
+      "errors": []
+    },
+    "ME04": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "clientWidth": 390,
+      "stage": {
+        "left": 20,
+        "top": 181.890625,
+        "right": 370,
+        "bottom": 481.890625,
+        "width": 350,
+        "height": 300
+      },
+      "hotspot": {
+        "left": 312,
+        "top": 230.890625,
+        "right": 356,
+        "bottom": 274.890625,
+        "width": 44,
+        "height": 44
+      },
+      "detail": {
+        "left": 106,
+        "top": 279.890625,
+        "right": 356,
+        "bottom": 316.265625,
+        "width": 250,
+        "height": 36.375
+      },
+      "title": {
+        "left": 110.484375,
+        "top": 357.203125,
+        "right": 279.515625,
+        "bottom": 388.390625,
+        "width": 169.03125,
+        "height": 31.1875
+      },
+      "date": {
+        "left": 84.515625,
+        "top": 396.390625,
+        "right": 305.484375,
+        "bottom": 412.890625,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 101.96875,
+        "top": 340.203125,
+        "right": 288.015625,
+        "bottom": 349.203125,
+        "width": 186.046875,
+        "height": 9
+      },
+      "actions": {
+        "left": 43.953125,
+        "top": 425.890625,
+        "right": 346.046875,
+        "bottom": 459.890625,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 288.65625,
+        "top": 192.890625,
+        "right": 356,
+        "bottom": 218.890625,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": false,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": 23.9375,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-me04 is-open",
+      "names": "Maitri & Kiran",
+      "pageErrors": [],
+      "errors": []
+    },
+    "MW07": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "clientWidth": 390,
+      "stage": {
+        "left": 20,
+        "top": 181.890625,
+        "right": 370,
+        "bottom": 481.890625,
+        "width": 350,
+        "height": 300
+      },
+      "hotspot": {
+        "left": 312,
+        "top": 230.890625,
+        "right": 356,
+        "bottom": 274.890625,
+        "width": 44,
+        "height": 44
+      },
+      "detail": {
+        "left": 106,
+        "top": 279.890625,
+        "right": 356,
+        "bottom": 305.078125,
+        "width": 250,
+        "height": 25.1875
+      },
+      "title": {
+        "left": 109.578125,
+        "top": 357.203125,
+        "right": 280.40625,
+        "bottom": 388.390625,
+        "width": 170.828125,
+        "height": 31.1875
+      },
+      "date": {
+        "left": 84.515625,
+        "top": 396.390625,
+        "right": 305.484375,
+        "bottom": 412.890625,
+        "width": 220.96875,
+        "height": 16.5
+      },
+      "kicker": {
+        "left": 123.390625,
+        "top": 340.203125,
+        "right": 266.59375,
+        "bottom": 349.203125,
+        "width": 143.203125,
+        "height": 9
+      },
+      "actions": {
+        "left": 43.953125,
+        "top": 425.890625,
+        "right": 346.046875,
+        "bottom": 459.890625,
+        "width": 302.09375,
+        "height": 34
+      },
+      "sound": {
+        "left": 288.65625,
+        "top": 192.890625,
+        "right": 356,
+        "bottom": 218.890625,
+        "width": 67.34375,
+        "height": 26
+      },
+      "detailHidden": false,
+      "detailOverlapsKicker": false,
+      "detailOverlapsTitle": false,
+      "detailOverlapsDate": false,
+      "detailOverlapsActions": false,
+      "hotspotOverlapsSound": false,
+      "detailKickerGap": 35.125,
+      "titleOpacity": "1",
+      "dateOpacity": "1",
+      "stageState": "opening-stage art-mw07 lantern-lit is-open geometry-highlighted",
+      "names": "Amina & Zayd",
+      "pageErrors": [],
+      "errors": []
+    }
+  },
+  "maximumNameInputs": {
+    "first": 31,
+    "second": 32,
+    "editorLimit": 32
+  },
+  "longNames320": {
+    "ME01": {
+      "stage": {
+        "left": 20,
+        "top": -295.109375,
+        "right": 300,
+        "bottom": 4.890625,
+        "width": 280,
+        "height": 300
+      },
+      "title": {
+        "left": 35,
+        "top": -194.390625,
+        "right": 285,
+        "bottom": -129.609375,
+        "width": 250,
+        "height": 64.78125
+      },
+      "titleFontSize": "20px",
+      "longNameClass": true,
+      "overflow": 0,
+      "titleInside": true,
+      "overlapsKicker": false,
+      "overlapsDate": false,
+      "overlapsActions": false,
+      "overlapsStageId": false,
+      "overlapsSound": false,
+      "invitationLongNameClass": true,
+      "invitationNamesFontSize": "22px",
+      "invitationNamesRect": {
+        "left": 35,
+        "top": 71.484375,
+        "right": 285,
+        "bottom": 142.734375,
+        "width": 250,
+        "height": 71.25
+      },
+      "invitationNamesInside": true,
+      "invitationNamesOverlapEvent": false,
+      "invitationNamesOverlapDivider": false
+    },
+    "GE02": {
+      "stage": {
+        "left": 20,
+        "top": -295.109375,
+        "right": 300,
+        "bottom": 4.890625,
+        "width": 280,
+        "height": 300
+      },
+      "title": {
+        "left": 35,
+        "top": -194.390625,
+        "right": 285,
+        "bottom": -129.609375,
+        "width": 250,
+        "height": 64.78125
+      },
+      "titleFontSize": "20px",
+      "longNameClass": true,
+      "overflow": 0,
+      "titleInside": true,
+      "overlapsKicker": false,
+      "overlapsDate": false,
+      "overlapsActions": false,
+      "overlapsStageId": false,
+      "overlapsSound": false,
+      "invitationLongNameClass": true,
+      "invitationNamesFontSize": "22px",
+      "invitationNamesRect": {
+        "left": 35,
+        "top": 71.484375,
+        "right": 285,
+        "bottom": 142.734375,
+        "width": 250,
+        "height": 71.25
+      },
+      "invitationNamesInside": true,
+      "invitationNamesOverlapEvent": false,
+      "invitationNamesOverlapDivider": false
+    },
+    "ME04": {
+      "stage": {
+        "left": 20,
+        "top": -294.8125,
+        "right": 300,
+        "bottom": 5.1875,
+        "width": 280,
+        "height": 300
+      },
+      "title": {
+        "left": 35,
+        "top": -194.09375,
+        "right": 285,
+        "bottom": -129.3125,
+        "width": 250,
+        "height": 64.78125
+      },
+      "titleFontSize": "20px",
+      "longNameClass": true,
+      "overflow": 0,
+      "titleInside": true,
+      "overlapsKicker": false,
+      "overlapsDate": false,
+      "overlapsActions": false,
+      "overlapsStageId": false,
+      "overlapsSound": false,
+      "invitationLongNameClass": true,
+      "invitationNamesFontSize": "22px",
+      "invitationNamesRect": {
+        "left": 35,
+        "top": 70.78125,
+        "right": 285,
+        "bottom": 142.03125,
+        "width": 250,
+        "height": 71.25
+      },
+      "invitationNamesInside": true,
+      "invitationNamesOverlapEvent": false,
+      "invitationNamesOverlapDivider": false
+    },
+    "MW07": {
+      "stage": {
+        "left": 20,
+        "top": -294.8125,
+        "right": 300,
+        "bottom": 5.1875,
+        "width": 280,
+        "height": 300
+      },
+      "title": {
+        "left": 35,
+        "top": -194.09375,
+        "right": 285,
+        "bottom": -129.3125,
+        "width": 250,
+        "height": 64.78125
+      },
+      "titleFontSize": "20px",
+      "longNameClass": true,
+      "overflow": 0,
+      "titleInside": true,
+      "overlapsKicker": false,
+      "overlapsDate": false,
+      "overlapsActions": false,
+      "overlapsStageId": false,
+      "overlapsSound": false,
+      "invitationLongNameClass": true,
+      "invitationNamesFontSize": "22px",
+      "invitationNamesRect": {
+        "left": 35,
+        "top": 71.78125,
+        "right": 285,
+        "bottom": 143.03125,
+        "width": 250,
+        "height": 71.25
+      },
+      "invitationNamesInside": true,
+      "invitationNamesOverlapEvent": false,
+      "invitationNamesOverlapDivider": false
+    }
+  }
+}

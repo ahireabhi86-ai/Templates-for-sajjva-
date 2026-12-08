@@ -1,0 +1,92 @@
+{
+  "mode": "no-preference",
+  "durationSeconds": 9.0,
+  "flagships": [
+    {
+      "template": "ME01",
+      "elapsedSeconds": 8.968,
+      "initial": {
+        "state": "opening-stage art-me01 is-playing",
+        "duration": "9s",
+        "cssDuration": "9s",
+        "titleOpacity": "0",
+        "dateOpacity": "0",
+        "progressWidth": 0,
+        "motion": false
+      },
+      "final": {
+        "state": "opening-stage art-me01 is-open",
+        "titleOpacity": "1",
+        "dateOpacity": "1",
+        "progressWidth": 678.5,
+        "progressTrackWidth": 678.5,
+        "names": "Aarohi & Vihaan"
+      }
+    },
+    {
+      "template": "GE02",
+      "elapsedSeconds": 9.048,
+      "initial": {
+        "state": "opening-stage art-ge02 is-playing",
+        "duration": "9s",
+        "cssDuration": "9s",
+        "titleOpacity": "0",
+        "dateOpacity": "0",
+        "progressWidth": 0,
+        "motion": false
+      },
+      "final": {
+        "state": "opening-stage art-ge02 is-open",
+        "titleOpacity": "1",
+        "dateOpacity": "1",
+        "progressWidth": 678.5,
+        "progressTrackWidth": 678.5,
+        "names": "Aarohi & Vihaan"
+      }
+    },
+    {
+      "template": "ME04",
+      "elapsedSeconds": 9.039,
+      "initial": {
+        "state": "opening-stage art-me04 is-playing",
+        "duration": "9s",
+        "cssDuration": "9s",
+        "titleOpacity": "0",
+        "dateOpacity": "0",
+        "progressWidth": 0,
+        "motion": false
+      },
+      "final": {
+        "state": "opening-stage art-me04 is-open",
+        "titleOpacity": "1",
+        "dateOpacity": "1",
+        "progressWidth": 678.5,
+        "progressTrackWidth": 678.5,
+        "names": "Maitri & Kiran"
+      }
+    },
+    {
+      "template": "MW07",
+      "elapsedSeconds": 9.062,
+      "initial": {
+        "state": "opening-stage art-mw07 is-playing",
+        "duration": "9s",
+        "cssDuration": "9s",
+        "titleOpacity": "0",
+        "dateOpacity": "0",
+        "progressWidth": 0,
+        "motion": false
+      },
+      "final": {
+        "state": "opening-stage art-mw07 lantern-lit is-open",
+        "titleOpacity": "1",
+        "dateOpacity": "1",
+        "progressWidth": 678.5,
+        "progressTrackWidth": 678.5,
+        "names": "Amina & Zayd"
+      }
+    }
+  ],
+  "skipReplayPath": true,
+  "errors": []
+}

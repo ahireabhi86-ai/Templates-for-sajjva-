@@ -1,0 +1,17 @@
+{
+  "name": "sajjva-atelier",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SAJJVA's premium Indian digital wedding and engagement invitation atelier.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 4173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "catalog:build": "python3 scripts/build_catalog.py",
+    "qa": "python3 scripts/qa_catalog.py"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}

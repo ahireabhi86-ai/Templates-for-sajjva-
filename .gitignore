@@ -1,0 +1,7 @@
+node_modules/
+dist/
+
+# Local audit output
+.pytest_cache/
+__pycache__/
+*.pyc
